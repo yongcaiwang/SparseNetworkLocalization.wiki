@@ -1,2 +1,2 @@
 Welcome to the SparseNetworkLocalization wiki!
-![aaapresult](/result/aaapresult.png)
+![aaapresult](https://github.com/yongcaiwang/SparseNetworkLocalization/result/aaapresult.jpg)
